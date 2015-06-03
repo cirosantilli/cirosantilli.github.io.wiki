@@ -1,3 +1,4 @@
+- 2015-04-23 30K + 20K follower tweets: https://twitter.com/ZhouFengSuo/status/604461488716144640 https://twitter.com/L5d/status/604512128083574784
 - 2015-04-23 10K follower RT: https://twitter.com/cirosantilli/status/590993653470011393
 - 2015-04-09 largest peak on analytics so far: http://v2ex.com/t/182766 https://zh.wikipedia.org/wiki/V2EX because of anti communist messages
 - 2015-03-26 176 follower RT: https://twitter.com/nybblr/status/581109381632245760
