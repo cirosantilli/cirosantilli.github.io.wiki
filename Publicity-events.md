@@ -9,3 +9,7 @@
 - 2015-03-21 went public about xiaohua's mother in prison 
 - 2014-12-06 Hacker News 4 points: https://news.ycombinator.com/item?id=8706805
 - 2014-11-29 Commonmark Forum 2 likes: http://talk.commonmark.org/t/style-guide-for-commonmark/935/6
+
+Other mentions:
+
+- http://www.helplib.com/qa/43662?start=10#a_list_title
