@@ -1,3 +1,4 @@
+- 2015-12: http://v2ex.com/t/245507
 - 2015-08-18: http://www.zhihu.com/question/34775392
 - 2015-08-18: https://www.v2ex.com/t/214015 again
 - 2015-06-10: http://meta.stackoverflow.com/questions/298950/are-political-profiles-that-could-possibly-affect-the-participations-of-other-us
