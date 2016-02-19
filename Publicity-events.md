@@ -1,5 +1,5 @@
-- 2015-02: http://bbs.tianya.cn/post-worldlook-1631253-1.shtml by the same author of this post https://disqus.com/home/discussion/cirosantilli/home_ciro_santilli_73/#comment-2522709535
-- 2015-12: http://v2ex.com/t/245507
+- 2015-02: http://bbs.tianya.cn/post-worldlook-1631253-1.shtml by the same author of this post https://disqus.com/home/discussion/cirosantilli/home_ciro_santilli_73/#comment-2522709535 and http://www.weibo.com/u/3173823577?is_hot=1
+- 2015-12: http://v2ex.com/t/245507 also sent me a private message.
 - 2015-08-18: http://www.zhihu.com/question/34775392
 - 2015-08-18: https://www.v2ex.com/t/214015 again
 - 2015-06-10: http://meta.stackoverflow.com/questions/298950/are-political-profiles-that-could-possibly-affect-the-participations-of-other-us
