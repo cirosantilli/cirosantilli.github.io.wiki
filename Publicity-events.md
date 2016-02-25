@@ -3,6 +3,7 @@
 - 2015-08-18: https://www.v2ex.com/t/214015 again
 - 2015-06-10: http://meta.stackoverflow.com/questions/298950/are-political-profiles-that-could-possibly-affect-the-participations-of-other-us
 - 2015-06-05: 70K follower RT: https://twitter.com/zuola
+- 2015-06 http://blog.sina.com.cn/s/blog_4909c5150102wc31.html
 - 2015-05-30: 30K + 20K follower tweets: https://twitter.com/ZhouFengSuo/status/604461488716144640 https://twitter.com/L5d/status/604512128083574784
 - 2015-04-23 10K follower RT: https://twitter.com/cirosantilli/status/590993653470011393
 - 2015-04-09 largest peak on analytics so far: http://v2ex.com/t/182766 https://zh.wikipedia.org/wiki/V2EX because of anti communist messages
