@@ -1,3 +1,4 @@
+- 2016-06: http://twiki.amd.com/twiki/bin/view/ZNVerif/ZenX86MindShareTraining Cool, an AMD internal wiki is linking to me! :-)
 - 2016-02: http://bbs.tianya.cn/post-worldlook-1631253-1.shtml and http://bbs.tianya.cn/post-333-824891-1.shtml likely same author of https://disqus.com/home/discussion/cirosantilli/home_ciro_santilli_73/#comment-2522709535 and http://www.weibo.com/5601627311/DiAfrySOP?from=page_1005055601627311_profile&wvr=6&mod=weibotime&type=comment and https://www.zhihu.com/question/34775392/answer/87045074 ?
 - 2015-11 http://tangzx.qiniudn.com/note-00001.html
 - 2015-08-18: http://www.zhihu.com/question/34775392
