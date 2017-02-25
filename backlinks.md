@@ -1,3 +1,4 @@
+- notify.discoverfinancial/notify-Legal_Notice_Splash_Page
 - 2017 https://github.ibm.com
 - 2016-11: http://heavy-ion-collisions.info/protected/private_mp/ `whois` of domain by https://twitter.com/mploskon
 - 2016-06: http://twiki.amd.com/twiki/bin/view/ZNVerif/ZenX86MindShareTraining Cool, an AMD internal wiki is linking to me! :-) MindShare is a training partner: http://developer.amd.com/partners/training-partners/mindshare/ They've linked to /x86-paging/
