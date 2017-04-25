@@ -1,4 +1,4 @@
-- 2017-04: https://gerrit-va.unx.sas.com an internal gerrit instance from SAS, but no path. So what is unx? Maybe Unix as in https://support.sas.com/documentation/cdl/en/hostunx/61879/HTML/default/viewer.htm#titlepage.htm
+- 2017-04: https://gerrit-va.unx.sas.com an internal gerrit instance from SAS, but no path. So what is unx? Maybe Unix as in: https://support.sas.com/documentation/cdl/en/hostunx/61879/HTML/default/viewer.htm#titlepage.htm
 - 2017-03-01: huge influx (8k views, largest ever) due to hacker news x86 paging: https://news.ycombinator.com/item?id=13773219 (140 points).
   Led to further influxes from usual secondary websites:
   - https://www.reddit.com/r/programming/comments/5wxvah/x86_paging_tutorial/ (50 upvotes)
