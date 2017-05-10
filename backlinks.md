@@ -7,6 +7,7 @@
   - https://twitter.com/binitamshah/status/837110197155942400 (30k followers),
   - https://lobste.rs/s/xhnwta/x86_paging_tutorial (7 upvotes)
   - jira/confluence/display/QTEAM/2017/03/06/News+digest+%252390 anonymized Confluence of some mystery company. Wonder which one! Only clue is the QTEAM thing. Quality assurance team of some silicon company!?
+- 2017-03: http://bbs.pediy.com/thread-216495.htm hacking links x86 paging. https://web.archive.org/web/20170510055210/http://bbs.pediy.com/thread-216495.htm
 - 2017-02 http://newsmth.net/frames.html TODO http://www.hd315.gov.cn/beian/view.asp?bianhao=010202005082200559 https://en.wikipedia.org/wiki/Chinese_public_security_bureau
 - 2017-02 TODO facebook large elf-hello-world influx
 - 2017-02 twitter 8qxPa4lmVM TODO
