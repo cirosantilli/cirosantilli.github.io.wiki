@@ -1,12 +1,13 @@
 - 2017-04: http://www.pearltrees.com/xatziprism/executables-elf-obj/id17497003
 - 2017-04: http://ju.outofmemory.cn/entry/243518 to markdown style guide
 - 2017-04: https://gerrit-va.unx.sas.com an internal gerrit instance from SAS, but no path, linking to /markdown-style-guide . So what is unx? Maybe Unix as in: https://support.sas.com/documentation/cdl/en/hostunx/61879/HTML/default/viewer.htm#titlepage.htm
-- 2017-03: https://twitter.com/0xAX/status/837218418109607936
 - 2017-03-01: huge influx (8k views, largest ever) due to hacker news x86 paging: https://news.ycombinator.com/item?id=13773219 (140 points).
   Led to further influxes from usual secondary websites:
   - https://www.reddit.com/r/programming/comments/5wxvah/x86_paging_tutorial/ (50 upvotes)
   - https://twitter.com/binitamshah/status/837110197155942400 (30k followers),
   - https://lobste.rs/s/xhnwta/x86_paging_tutorial (7 upvotes)
+  - https://twitter.com/0xAX/status/837218418109607936 5k follows
+  - https://twitter.com/dariomanesku/status/838174351690248193 1k follows
   - jira/confluence/display/QTEAM/2017/03/06/News+digest+%252390 anonymized Confluence of some mystery company. Wonder which one! Only clue is the QTEAM thing. Quality assurance team of some silicon company!?
 - 2017-03: http://bbs.pediy.com/thread-216495.htm hacking links x86 paging. https://web.archive.org/web/20170510055210/http://bbs.pediy.com/thread-216495.htm
 - 2017-02 http://newsmth.net/frames.html TODO http://www.hd315.gov.cn/beian/view.asp?bianhao=010202005082200559 https://en.wikipedia.org/wiki/Chinese_public_security_bureau
