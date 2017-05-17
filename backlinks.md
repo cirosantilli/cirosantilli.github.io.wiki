@@ -1,4 +1,4 @@
-- 2017-05: https://news.ycombinator.com/item?id=14359159 150 points, get ready for da bomb!
+- 2017-05: https://news.ycombinator.com/item?id=14359159 150 points, top of front page, get ready for da bomb! https://web.archive.org/web/20170517174951/https://news.ycombinator.com/news
 - 2017-05: http://mattmcshane.com/ (list of links)
 - 2017-04: http://www.pearltrees.com/xatziprism/executables-elf-obj/id17497003
 - 2017-04: http://ju.outofmemory.cn/entry/243518 to markdown style guide
