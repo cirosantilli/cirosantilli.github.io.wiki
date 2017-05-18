@@ -1,6 +1,6 @@
 Backlinks:
 
-- 2017-05-17: https://news.ycombinator.com/item?id=14359159 150 points, top of front page, get ready for da bomb! https://web.archive.org/web/20170517174951/https://news.ycombinator.com/news Got 6 upvotes on SO answer in a day, checked HN, was not let down!!
+- 2017-05-17: https://news.ycombinator.com/item?id=14359159 300 points, top of front page, get ready for da bomb! https://web.archive.org/web/20170517174951/https://news.ycombinator.com/news Got 6 upvotes on SO answer in a day, checked HN, was not let down!!
     - https://twitter.com/r3l0z/status/864970932552699904 1k followers
     - https://www.reddit.com/r/programming/comments/6bpvpi/elf_hello_world/ 15 upvotes
     - http://www.cirosantilli.com/elf-hello-world/ 5 upvotes
