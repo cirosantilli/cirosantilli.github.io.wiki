@@ -4,7 +4,7 @@ Backlinks:
     - https://twitter.com/r3l0z/status/864970932552699904 1k followers
     - https://www.reddit.com/r/programming/comments/6bpvpi/elf_hello_world/ 15 upvotes
     - http://www.cirosantilli.com/elf-hello-world/ 5 upvotes
-    - http://itbsbfvlnt8kchnvv6bps0c41tuot1h1.gadgets.mitre.org:7012/gmodules/gadgets/ifr must be some internal aggregator of: https://www.mitre.org/ See also: https://productforums.google.com/forum/#!topic/websearch/IknCf00onlA;context-place=topicsearchin/websearch/authorid$3AAPn2wQdOebeJrsIqsAcwBpNTVqT5SWJiKLwYMDMa2Vtkuig8SzGKPeIYoQdUAm8mvOd7f9p7hQke%7Csort:date%7Cspell:false
+    - http://itbsbfvlnt8kchnvv6bps0c41tuot1h1.gadgets.mitre.org:7012/gmodules/gadgets/ifr must be some internal aggregator of: https://www.mitre.org/ See also: https://productforums.google.com/forum/#!topic/websearch/IknCf00onlA;context-place=topicsearchin/websearch/authorid$3AAPn2wQdOebeJrsIqsAcwBpNTVqT5SWJiKLwYMDMa2Vtkuig8SzGKPeIYoQdUAm8mvOd7f9p7hQke%7Csort:date%7Cspell:false Likely linked to their cyber security activities.
 - 2017-05: http://mattmcshane.com/ (list of links)
 - 2017-04: http://www.pearltrees.com/xatziprism/executables-elf-obj/id17497003
 - 2017-04: http://ju.outofmemory.cn/entry/243518 to markdown style guide
