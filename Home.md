@@ -1,6 +1,7 @@
 Backlinks:
 
 - 2017-05-17: https://news.ycombinator.com/item?id=14359159 150 points, top of front page, get ready for da bomb! https://web.archive.org/web/20170517174951/https://news.ycombinator.com/news Got 6 upvotes on SO answer in a day, checked HN, was not let down!!
+    - https://twitter.com/r3l0z/status/864970932552699904 1k followers
 - 2017-05: http://mattmcshane.com/ (list of links)
 - 2017-04: http://www.pearltrees.com/xatziprism/executables-elf-obj/id17497003
 - 2017-04: http://ju.outofmemory.cn/entry/243518 to markdown style guide
