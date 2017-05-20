@@ -7,6 +7,8 @@ Backlinks:
     - http://itbsbfvlnt8kchnvv6bps0c41tuot1h1.gadgets.mitre.org:7012/gmodules/gadgets/ifr must be some internal aggregator of: https://www.mitre.org/ See also: https://productforums.google.com/forum/#!topic/websearch/IknCf00onlA;context-place=topicsearchin/websearch/authorid$3AAPn2wQdOebeJrsIqsAcwBpNTVqT5SWJiKLwYMDMa2Vtkuig8SzGKPeIYoQdUAm8mvOd7f9p7hQke%7Csort:date%7Cspell:false Likely linked to their cyber security activities.
     - https://twitter.com/binitamshah/status/865127457329786880 30k followers
     - https://twitter.com/Miguel_Arroyo76 5k followers
+    - https://www.facebook.com/linuxtechnologytidbits/posts/828156057323012 4k follows
+    - https://www.facebook.com/groups/programmerMagazine/permalink/1705745699442139/ 18k follows
 - 2017-05: http://mattmcshane.com/ (list of links)
 - 2017-04: http://www.pearltrees.com/xatziprism/executables-elf-obj/id17497003
 - 2017-04: http://ju.outofmemory.cn/entry/243518 to markdown style guide
