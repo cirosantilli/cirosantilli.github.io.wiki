@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2017-07: http://foros.3dgames.com.ar/threads/888306-offtopic-oficial-charlas-de-cafe-hay-slack-(pedir-inv-pasen-mail)/page307
 - 2017-06: http://km.oa.com/articles/show/329260 to ELF hello world
 - 2017-06: http://chengjiajun.huawei.com:9082/ to /markdown-style-guide
 - 2017-06: https://hackernoon.com/believe-it-or-not-github-edition-90e61a1bdf4b streak saga
