@@ -1,6 +1,6 @@
 Backlinks:
 
-- 2017-11: http://qwiki.qualcomm.com/qct-corebsp-badger/ELF:Understanding_&_Analysis
+- 2017-11: http://qwiki.qualcomm.com/qct-corebsp-badger/ELF:Understanding_&_Analysis to elf cheat
     - Software: https://sourceforge.net/projects/qwikiwiki/
     - bsp: board support package
     - qct: Qualcomm CDMA Technologies, qualcomms semicon division, CDMA: https://en.wikipedia.org/wiki/Code-division_multiple_access
