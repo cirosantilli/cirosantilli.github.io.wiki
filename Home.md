@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2017-11: http://cfsrating.sonicwall.com:8080/cfs/actions/rating.do to `/`. Hosted sonicwall.com for https://www.linkedin.com/company/cfs-rating/
 - 2017-11: http://qwiki.qualcomm.com/qct-corebsp-badger/ELF:Understanding_&_Analysis to elf cheat
     - Software: https://sourceforge.net/projects/qwikiwiki/
     - bsp: board support package
