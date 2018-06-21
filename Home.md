@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2018-06: https://twitter.com/novoreorx/status/1007494441404284934 I'm officially a shuaige now. http://archive.is/0wp6C
 - http://iprism500.lhi.com/cgi-bin/nph-xauth to markdown style guide. TODO what is it.
 - http://notify.vwag.com/notify-NotifyUser-VW-like-english to ELF cheat. TODO volkswagen related, or something else? Why can't I access that domain?
 - 2017-11: http://sp2k13main/wiki/Seiten/Team_SoftwareSystemsEngineering.aspx to markdown style guide. TODO what is this.
