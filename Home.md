@@ -1,5 +1,8 @@
 Backlinks:
 
+- 2018-08:
+  - http://notify.bluecoat.com/notify-Notify_ING_User_3 to markdown style guide. https://en.wikipedia.org/wiki/Blue_Coat_Systems
+  - http://login.ext.hpe.com/ to skills, some HR person then
 - 2018-08: http://sandboxng.ml/about/ | https://web.archive.org/web/20180809213634/http://sandboxng.ml/about/ I inspired someone :-)
 - 2018-07: in-blr01-fw01-trust-nxn.nxn.nxp.com:6080/php/browser_challenge.php ELF hello world. Looks like an URL hider. What is blr?
 - 2018-06: https://twitter.com/novoreorx/status/1007494441404284934 I'm officially a shuaige now. http://archive.is/0wp6C Timing suspiciously close to: https://github.com/cirosantilli/chat/issues/35
