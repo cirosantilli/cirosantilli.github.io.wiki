@@ -1,5 +1,6 @@
 Backlinks:
 
+- 2018-10: https://www.spinics.net/lists/newbies/msg60999.html | https://www.linkedin.com/in/XceptN/
 - 2018-08:
   - http://notify.bluecoat.com/notify-Notify_ING_User_3 to markdown style guide. https://en.wikipedia.org/wiki/Blue_Coat_Systems
   - http://login.ext.hpe.com/ to skills, some HR person then
