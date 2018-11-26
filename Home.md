@@ -1,5 +1,9 @@
 Backlinks:
 
+
+-   2018-11-26 http://web.archive.org/web/20181126123625/https://news.ycombinator.com
+    -   <https://news.ycombinator.com/item?id=18531393>
+    -   <https://www.reddit.com/r/programming/comments/a0jo1a/how_to_run_a_program_without_an_operating_system/>
 - 2018-10: https://www.spinics.net/lists/newbies/msg60999.html | https://www.linkedin.com/in/XceptN/
 - 2018-08:
   - http://notify.bluecoat.com/notify-Notify_ING_User_3 to markdown style guide. https://en.wikipedia.org/wiki/Blue_Coat_Systems
