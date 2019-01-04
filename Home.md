@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2018-12-28 http://www.cirosantilli.com/markdown-style-guide/#dollar-signs-in-shell-code twitter fOSXiCyaPR TODO find source
 -   2018-11-26 http://web.archive.org/web/20181126123625/https://news.ycombinator.com
     -   <https://news.ycombinator.com/item?id=18531393>
     -   <https://www.reddit.com/r/programming/comments/a0jo1a/how_to_run_a_program_without_an_operating_system/>
