@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2019-06: https://www.mentebinaria.com.br/forums/topic/528-um-exemplo-de-talvez-o-menor-execut%C3%A1vel-%C3%BAtil-que-voc%C3%AA-pode-escrever-em-c/ to ELF cheat
 -   2018-03 https://lobste.rs/s/hbllwz/ciro_santilli_s_grading_system_for
 -   2018-03 https://pandolia.net/mybookmarks.html | http://web.archive.org/web/20190303191957/https://pandolia.net/mybookmarks.html
 -   2018-02: https://osandamalith.com/2019/02/11/linux-reverse-engineering-ctfs-for-beginners/ to ELF hello world
