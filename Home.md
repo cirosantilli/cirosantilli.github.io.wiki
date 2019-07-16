@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2019-07: https://ibugone.com/skills/ | http://web.archive.org/web/20190716081132/https://ibugone.com/skills/
 -   2019-06: https://github.com/Max-Novak | http://archive.is/tglui we have a lot in common, save education and China!
 -   2019-06: https://www.mentebinaria.com.br/forums/topic/528-um-exemplo-de-talvez-o-menor-execut%C3%A1vel-%C3%BAtil-que-voc%C3%AA-pode-escrever-em-c/ to ELF cheat
 -   2018-03 https://lobste.rs/s/hbllwz/ciro_santilli_s_grading_system_for
