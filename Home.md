@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2019-09: https://linuxhint.com/understanding_elf_file_format/ | http://web.archive.org/web/20190915174821/https://linuxhint.com/understanding_elf_file_format/ to ELF hello world
 -   2019-07: https://ibugone.com/skills/ | http://web.archive.org/web/20190716081132/https://ibugone.com/skills/
 -   2019-06: https://github.com/Max-Novak | http://archive.is/tglui we have a lot in common, save education and China!
 -   2019-06: https://www.mentebinaria.com.br/forums/topic/528-um-exemplo-de-talvez-o-menor-execut%C3%A1vel-%C3%BAtil-que-voc%C3%AA-pode-escrever-em-c/ to ELF cheat
