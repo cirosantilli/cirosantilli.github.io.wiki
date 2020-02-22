@@ -1,5 +1,7 @@
 Backlinks:
 
+-   2020-02: to markdown style guide: https://blogguide.ropensci.org/technical.html
+-   2020-02: to markdown style guide: https://bitbucket-dev.glb.syfbank.com/projects/CENG/repos/aws-standards/pull-requests/43/overview Likely https://en.wikipedia.org/wiki/Synchrony_Financial e.g. "syfbank" appears at: https://www.synchronybank.com/sites/syfbank/documents/wres010018.pdf Possibly a reference to GLBA Act https://en.wikipedia.org/wiki/Gramm%E2%80%93Leach%E2%80%93Bliley_Act
 -   2020-02: https://ev.turnitin.com/app/carta/en_us/ to x86-paging A learning website, ev must be the subdomain of some customer company. EV could also be Electric Vehicle.
 -   2020-02 http://rsapp.jp/private/wiki/pages/viewpage.action to git tutorial. Can't find what it is easily.
 -   2019-11: https://campus.eseo.fr/pluginfile.php/114555/mod_resource/content/1/CS6.html to ELF
