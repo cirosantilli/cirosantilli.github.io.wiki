@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2020-04-01 https://juliangr.github.io/Hello-World/ "I happen to spend some of my time in the weekends reading other’s blogs (promise to write a future post about my inspirations) and I couldn’t be more delighted by some stuff you find (if you are going to click only in one link in this blog, let it be this one: cirosantilli.com)"
 -   2020-04-01 https://boards.4channel.org/g/thread/75253406/im-on-torbrowser-can-anyone-give-me-sites-for "cirosantilli.com (click on link after the 219th occurrence of ciro santilli DO NOT ENABLE JAVASCRIPT AFTER CLICKING LINK!!!)"
 -   2020-03-16 https://boards.4channel.org/g/thread/75097729/who-is-this-guy | http://archive.is/W1ocv side effect of a 2020-03-15 hacker news event: https://github.com/cirosantilli/linux-kernel-module-cheat/wiki Mostly supportive. Ciro learnt what "based" means.
 -   2020-03: unknown Twitter links to home: jmA3f73aQh , rTtE5rrwU6
