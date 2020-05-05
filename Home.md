@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2020-05-05 http://shahenn.com/linksys/my-links.php to elf-hello-world No info on the website, feels like a personal server.
 -   2020-05-03 https://boards.4channel.org/g/thread/75728413 (Ciro started a thread asking people there to ping him)
 -   2020-04-30 https://boards.4channel.org/g/thread/75687327/interesting-website-thread | http://archive.is/LgDbK "Interesting Website thread" "https://cirosantilli.com/ What is even this?", "a guy who says his name over 500 times in his resume." (this is not cirosantilli.com is not my resume, it is your life) 'A CIA Glownigger that is pushing the "china bad narrative"' https://github.com/cirosantilli/china-dictatorship/tree/58d22899bbf80e6a593d2e136dca23868ed9eaf1#cia-funding
 -   2020-04-28 some vk.com link to elf-hello-world 23 hits
