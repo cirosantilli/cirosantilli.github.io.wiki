@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2020-12-17 http://skrox.fr/SLAE64-Assignment-3-Egg-Hunter-Shellcode/ x86-paging
 -   2020-12-07 https://tapd.oa.com/markdown-style-guide/zh.html which from previous analysis is Tencent owned. What tapd might be is explained at https://www.tapd.cn/ and https://www.tapd.cn/faq/ Looks like a Tencent Atlassian alternative.
 -   2020-12-06 https://classroom.google.com hits to x86-paging, 8 hits. Closed course management systems. No respect. One of them leaked a path: https://classroom.google.com/u/0/w/MTQzNTE4MDkxNTEy/t/all
 -   2020-10-01 from https://piazza.com to x86-paging. Closed course management systems. No respect.
