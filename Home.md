@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2021-07-23 http://rvbd-eng.atlassian.net/ to ELF hello world. Possibly a Atlassian cloud instance of https://en.wikipedia.org/wiki/Riverbed_Technology
 -   2021-04-05 https://www.cs.purdue.edu/ to ELF hello world
 -   2021-02-22 http://prod.uhrs.playmsn.com/UHRS/ to home. https://www.blackhatworld.com/seo/traffic-from-prod-uhrs-playmsn-com.1269084/ explains that these are humans from poor countries clicking websites to determine if they are spam or not for Bing search. Also mentioned at: https://www.coworker.org/petitions/test-662 "Universal Human Relevance System"
 -   2021-01-07 https://subreply.com/colejhudson/kjb "Ciro Santilli is an interesting corner case in the pantheon of high-conscientious, mostly online(?) individuals. Other notable figures here being Alexey Guzey, Gwern, etc." Being compared to a God? Check. To be fair, the Taiwanese had previously called Ciro 神. But first English one anyways.
