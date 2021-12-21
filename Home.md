@@ -1,5 +1,6 @@
 Backlinks:
 
+-   2021-12-21 http://smurf.mimuw.edu.pl/ to elf-hello-world "The Faculty of Mathematics, Informatics and Mechanics of the University of Warsaw has existed since 1969"
 -   2021-10-28 https://lms.noroff.no to elf-hello-world: https://en.wikipedia.org/wiki/Noroff_Education
 -   2021-08-04 https://adfs.contiwan.com to ELF hello world. This link: https://adfs.contiwan.com/adfs/ls/?SAMLRequest=jZA7a8QwEIT7%2BxVG%2Fdl6%2BXHC9nGQ5iBpkpAizSHLa3xgy452HfLzIxwCKdNMsTN8M2x9%2Fpqn5BMC3hffMJFydm4P9WWj0T%2FDxwZISUx4bNgWvFks3tF4OwMacubl8vRoZMrNGhZa3DKx5O0XFc8suT407Nb1QgJILaTulOtL4fRglZZKlY7Lgqshl5YrZYsOKijKzuY9FFpUp84654aIQdzg6pGsp0jmojoKfhTlKz8ZnhvN31lb76Hwn7UWEQLFlawdiVY0WYZ2nlIaA1hatwkh9UCm0lrtzi63aE5znf30tHX290nt4Rs%3D&RelayState=cmVhPWYxZTM4N2Y0ZjYxOTY2ZWVmNDJhMGJhZTcxMjU3YjMs suggests ownership by https://en.wikipedia.org/wiki/Continental_AG Continental AG
 -   2021-07-23 http://rvbd-eng.atlassian.net/ to ELF hello world. Possibly a Atlassian cloud instance of https://en.wikipedia.org/wiki/Riverbed_Technology
